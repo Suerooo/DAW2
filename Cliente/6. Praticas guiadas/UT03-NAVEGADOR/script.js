@@ -1,3 +1,4 @@
+// @ts-nocheck
 function showHideData() {
   const button_show_data = document.getElementById("button-show-data")
   const button_hidden_data = document.getElementById("button-hidden-data")
